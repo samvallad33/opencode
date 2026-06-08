@@ -860,7 +860,6 @@ Nested command template`,
       description: "Test command",
       template: "Hello from plural commands",
     })
-
     expect(config.command?.["nested/child"]).toEqual({
       description: "Nested command",
       template: "Nested command template",
